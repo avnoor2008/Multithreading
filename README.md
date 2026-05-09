@@ -89,7 +89,7 @@ Reason:
 ## 📈 Result Graphs
 
 ### Execution Time vs Threads
-(<img width="686" height="510" alt="image" src="https://github.com/user-attachments/assets/463729ff-abed-43ca-9c3d-732654275b47" />
+<img width="686" height="510" alt="image" src="https://github.com/user-attachments/assets/463729ff-abed-43ca-9c3d-732654275b47" />
 
 
 
@@ -128,3 +128,9 @@ Reason:
 
 ## 📌 Conclusion
 Multithreading improves performance up to a certain point. Beyond that, overhead and Python’s GIL reduce efficiency. Choosing the right number of threads is crucial for optimal performance.
+
+---
+
+## Author
+
+**Avnoor Kamboj**
